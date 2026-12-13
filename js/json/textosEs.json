@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "description": "NanoX Technologies ofrece desarrollo web Full Stack, colaboración técnica para agencias, optimización, refactorización y mantenimiento web.",
+    "title": "NanoX Technologies | Desarrollo Web Full Stack"
+  },
+  "brand": {
+    "ariaLabel": "NanoX Technologies - Inicio",
+    "logoHtml": "NanoX<span>Tech</span>"
+  },
+  "nav": {
+    "menuToggleAriaLabel": "Abrir menú",
+    "menuCloseAriaLabel": "Cerrar menú",
+    "mainAriaLabel": "Navegación principal",
+    "links": {
+      "services": "Servicios",
+      "collaboration": "Colaboración",
+      "process": "Proceso",
+      "contact": "Contacto"
+    },
+    "headerCta": "Hablemos de tu proyecto"
+  },
+  "hero": {
+    "eyebrow": "DESARROLLO WEB · COLABORACIÓN TÉCNICA · SOLUCIONES A MEDIDA",
+    "titleHtml": "Tu equipo técnico para llevar <span>los proyectos web más lejos.</span>",
+    "description": "Colaboro con agencias y empresas para desarrollar, mejorar y mantener sitios web y aplicaciones, con soluciones adaptadas a las necesidades de cada proyecto.",
+    "primaryCta": "Cuéntame tu proyecto",
+    "secondaryCta": "Descubre los servicios",
+    "note": "Comunicación directa. Soluciones prácticas. Desarrollo a medida."
+  },
+  "services": {
+    "eyebrow": "SERVICIOS",
+    "title": "Soluciones web para cada necesidad",
+    "subtitle": "Desarrollo y soporte técnico para nuevos proyectos y sitios web existentes.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Desarrollo web",
+        "description": "Creación de sitios web corporativos y experiencias digitales adaptadas a los objetivos de cada negocio."
+      },
+      {
+        "number": "02",
+        "title": "Aplicaciones e integraciones",
+        "description": "Desarrollo Full Stack e integración de servicios y APIs para resolver necesidades específicas."
+      },
+      {
+        "number": "03",
+        "title": "Optimización y mantenimiento",
+        "description": "Mejora del rendimiento, refactorización del código y mantenimiento técnico de sitios web existentes."
+      }
+    ]
+  },
+  "collaboration": {
+    "eyebrow": "COLABORACIÓN PROFESIONAL",
+    "title": "Un colaborador técnico para tu agencia",
+    "p1": "Amplía la capacidad de tu equipo con apoyo en desarrollo web, implementación de proyectos y resolución de necesidades técnicas.",
+    "p2": "Una colaboración directa y flexible, adaptada al alcance y a las necesidades de cada proyecto.",
+    "cta": "Hablemos de colaboración"
+  },
+  "process": {
+    "eyebrow": "METODOLOGÍA",
+    "title": "Un proceso claro y directo",
+    "subtitle": "Cada proyecto comienza entendiendo qué necesitas y qué resultado quieres conseguir.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Escuchamos",
+        "description": "Definimos las necesidades, el alcance y los objetivos del proyecto."
+      },
+      {
+        "number": "02",
+        "title": "Planificamos",
+        "description": "Concretamos la solución técnica y el trabajo necesario."
+      },
+      {
+        "number": "03",
+        "title": "Desarrollamos",
+        "description": "Implementamos la solución acordada y comprobamos su funcionamiento."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "HABLEMOS",
+    "title": "¿Tienes un proyecto entre manos?",
+    "description": "Si buscas colaboración técnica, necesitas desarrollar una web o quieres mejorar una existente, cuéntame qué tienes en mente.",
+    "cta": "Volver al inicio"
+  },
+  "footer": {
+    "tagline": "Desarrollo web y soluciones digitales a medida.",
+    "copyrightText": "NanoX Technologies. Todos los derechos reservados."
+  }
+}

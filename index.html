@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" data-attr="content:meta.description" content="">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0F172A">
+
+    <title data-text="meta.title"></title>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="#inicio" class="logo" data-attr="aria-label:brand.ariaLabel" data-html="brand.logoHtml"></a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                data-attr="aria-label:nav.menuToggleAriaLabel"
+                aria-expanded="false"
+                aria-controls="main-nav"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" data-attr="aria-label:nav.mainAriaLabel">
+                <ul>
+                    <li><a href="#servicios" data-text="nav.links.services"></a></li>
+                    <li><a href="#colaboracion" data-text="nav.links.collaboration"></a></li>
+                    <li><a href="#proceso" data-text="nav.links.process"></a></li>
+                    <li><a href="#contacto" data-text="nav.links.contact"></a></li>
+                </ul>
+            </nav>
+
+            <a href="#contacto" class="button button-primary header-cta" data-text="nav.headerCta"></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section" id="inicio">
+            <div class="container hero-content">
+                <p class="eyebrow" data-text="hero.eyebrow"></p>
+
+                <h1 data-html="hero.titleHtml"></h1>
+
+                <p class="hero-description" data-text="hero.description"></p>
+
+                <div class="hero-actions">
+                    <a href="#contacto" class="button button-primary" data-text="hero.primaryCta"></a>
+
+                    <a href="#servicios" class="button button-secondary" data-text="hero.secondaryCta"></a>
+                </div>
+
+                <p class="hero-note" data-text="hero.note"></p>
+            </div>
+        </section>
+
+        <section class="section services-section" id="servicios">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow" data-text="services.eyebrow"></p>
+                    <h2 data-text="services.title"></h2>
+                    <p data-text="services.subtitle"></p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <span class="service-number" data-text="services.items.0.number"></span>
+                        <h3 data-text="services.items.0.title"></h3>
+                        <p data-text="services.items.0.description"></p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number" data-text="services.items.1.number"></span>
+                        <h3 data-text="services.items.1.title"></h3>
+                        <p data-text="services.items.1.description"></p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number" data-text="services.items.2.number"></span>
+                        <h3 data-text="services.items.2.title"></h3>
+                        <p data-text="services.items.2.description"></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section collaboration-section" id="colaboracion">
+            <div class="container collaboration-content">
+                <div>
+                    <p class="eyebrow" data-text="collaboration.eyebrow"></p>
+                    <h2 data-text="collaboration.title"></h2>
+                </div>
+
+                <div class="collaboration-description">
+                    <p data-text="collaboration.p1"></p>
+
+                    <p data-text="collaboration.p2"></p>
+
+                    <a href="#contacto" class="text-link">
+                        <span data-text="collaboration.cta"></span> <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section process-section" id="proceso">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow" data-text="process.eyebrow"></p>
+                    <h2 data-text="process.title"></h2>
+                    <p data-text="process.subtitle"></p>
+                </div>
+
+                <ol class="process-grid">
+                    <li class="process-card">
+                        <span class="process-number" data-text="process.steps.0.number"></span>
+                        <h3 data-text="process.steps.0.title"></h3>
+                        <p data-text="process.steps.0.description"></p>
+                    </li>
+
+                    <li class="process-card">
+                        <span class="process-number" data-text="process.steps.1.number"></span>
+                        <h3 data-text="process.steps.1.title"></h3>
+                        <p data-text="process.steps.1.description"></p>
+                    </li>
+
+                    <li class="process-card">
+                        <span class="process-number" data-text="process.steps.2.number"></span>
+                        <h3 data-text="process.steps.2.title"></h3>
+                        <p data-text="process.steps.2.description"></p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contacto">
+            <div class="container contact-content">
+                <p class="eyebrow" data-text="contact.eyebrow"></p>
+                <h2 data-text="contact.title"></h2>
+
+                <p data-text="contact.description"></p>
+
+                <a href="#inicio" class="button button-primary" data-text="contact.cta"></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="#inicio" class="logo" data-attr="aria-label:brand.ariaLabel" data-html="brand.logoHtml"></a>
+
+            <p data-text="footer.tagline"></p>
+
+            <p class="copyright">
+                &copy; <span id="currentYear"></span> <span data-text="footer.copyrightText"></span>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
