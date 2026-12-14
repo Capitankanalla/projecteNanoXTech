@@ -1,11 +1,11 @@
 {
   "meta": {
-    "description": "NanoX Technologies ofrece desarrollo web Full Stack, colaboración técnica para agencias, optimización, refactorización y mantenimiento web.",
-    "title": "NanoX Technologies | Desarrollo Web Full Stack"
+    "description": "Nano X Tech ofrece desarrollo web Full Stack, colaboración técnica para agencias, optimización, refactorización y mantenimiento web.",
+    "title": "Nano X Tech | Desarrollo Web Full Stack"
   },
   "brand": {
-    "ariaLabel": "NanoX Technologies - Inicio",
-    "logoHtml": "NanoX<span>Tech</span>"
+    "ariaLabel": "Nano X Tech - Inicio",
+    "logoHtml": "Nano X<span> Tech</span>"
   },
   "nav": {
     "menuToggleAriaLabel": "Abrir menú",
