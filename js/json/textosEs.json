@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Nano X Tech ofrece desarrollo web Full Stack, colaboración técnica para agencias, optimización, refactorización y mantenimiento web.",
+    "description": "Nano X Tech, desarrollo web Full Stack, colaboración técnica para agencias, optimización, refactorización y mantenimiento web.",
     "title": "Nano X Tech | Desarrollo Web Full Stack"
   },
   "brand": {
@@ -20,9 +20,9 @@
   "hero": {
     "eyebrow": "DESARROLLO WEB · COLABORACIÓN TÉCNICA · SOLUCIONES A MEDIDA",
     "titleHtml": "Tu equipo técnico para llevar <span>los proyectos web más lejos.</span>",
-    "description": "Colaboro con agencias y empresas para desarrollar, mejorar y mantener sitios web y aplicaciones, con soluciones adaptadas a las necesidades de cada proyecto.",
-    "primaryCta": "Cuéntame tu proyecto",
-    "secondaryCta": "Descubre los servicios",
+    "description": "Colaboramos con agencias y empresas para desarrollar, mejorar y mantener sitios web y aplicaciones, con soluciones adaptadas a las necesidades de cada proyecto.",
+    "primaryCta": "Cuéntano tu proyecto",
+    "secondaryCta": "Descubre nuestros servicios",
     "note": "Comunicación directa. Soluciones prácticas. Desarrollo a medida."
   },
   "services": {
@@ -52,8 +52,8 @@
   },
   "featuredProjects": {
     "eyebrow": "PROYECTOS",
-    "title": "Muestra de trabajo reciente",
-    "subtitle": "Algunos ejemplos de arquitectura, desarrollo y optimización en producción.",
+    "title": "Proyectos recientes",
+    "subtitle": "Algunos ejemplos de arquitectura, desarrollo y optimización.",
     "viewAll": "Ver todos los proyectos",
     "items": [
       {
