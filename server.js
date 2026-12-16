@@ -8,7 +8,7 @@ app.use(express.static(__dirname));
 
 // Capturar rutes no trobades i retornar status 404 amb la pàgina 404
 app.use((req, res) => {
-  res.status(404).sendFile(path.join(__dirname, 'html', '404Alt.html'));
+  res.status(404).sendFile(path.join(__dirname, 'html', '404.html'));
 });
 
 app.listen(PORT, () => {
