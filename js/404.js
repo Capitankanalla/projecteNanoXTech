@@ -67,5 +67,5 @@ class Page404 {
   }
 }
 
-const page404 = new Page404('[data-404-root]', './404.json');
+const page404 = new Page404('[data-404-root]', './js/json/404.json');
 page404.init();
