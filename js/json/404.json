@@ -1,13 +1,13 @@
 {
   "title": "404 · En desarrollo | Full Stack & Front-End Dev",
   "eyebrow": "ERROR 404",
-  "status": "EN DESARROLLO · DISPONIBLE PARA AGENCIAS Y PROYECTOS",
+  "status": "WEB EN DESARROLLO · DISPONIBLE PARA AGENCIAS Y PROYECTOS EN nanoxtechnologies@gmail.com",
   "heading": "Full Stack & Front-End Developer",
-  "description": "Esta ruta aún no existe o la web está en desarrollo. Colaboro con agencias de marketing y clientes en desarrollo web, front-end a medida e integraciones full stack.",
+  "description": "La web está todavía en desarrollo. Colaboramos con agencias de marketing y clientes en desarrollo web a medida e integraciones full stack.",
   "actions": [
     {
       "label": "Contactar para proyectos",
-      "href": "mailto:el-teu-correu@exemple.com",
+      "href": "mailto:nanoxtechnologies@gmail.com",
       "variant": "primary",
       "external": false
     },
