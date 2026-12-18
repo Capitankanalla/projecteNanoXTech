@@ -18,3 +18,7 @@ app.get('/', (req, res) => {
 app.use('/projecteNanoXTech', (req, res) => {
   res.status(404).sendFile(path.join(__dirname, '404.html'));
 });
+// 4. Mantén l'arrencada del servidor al final de tot
+app.listen(PORT, () => {
+  console.log(`Servidor escoltant a http://localhost:${PORT}`);
+});
