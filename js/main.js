@@ -1,6 +1,8 @@
 'use strict';
 
-const CONTENT_URL = './js/json/textosEs.json';
+const CONTENT_URL = document.currentScript
+    ? new URL('./json/textosEs.json', document.currentScript.src).href
+    : './js/json/textosEs.json';
 
 function getByPath(obj, path) {
     return path.split('.').reduce((acc, part) => {
