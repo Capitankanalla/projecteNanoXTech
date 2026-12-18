@@ -1,21 +1,19 @@
+[
+  {
+  "eyebrow": "ERROR 404 · PÁGINA NO ENCONTRADA",
+  "titleMain": "No nos hemos perdido,",
+  "titleHighlight": "estamos de camino.",
+  "description": "Solo que estamos renovando nuestro sitio. Pero no te preocupes, te ayudamos a encontrar lo que necesitas.",
+  "ctaText": "Volver al inicio",
+  "contactPrompt": "¿Buscabas información de servicios o colaboración?",
+  "contactLinkText": "Ir a contacto"
+ },
+
 {
-  "title": "404 · En desarrollo | Full Stack & Front-End Dev",
-  "eyebrow": "ERROR 404",
-  "status": "WEB EN DESARROLLO · DISPONIBLE PARA AGENCIAS Y PROYECTOS EN nanoxtechnologies@gmail.com",
-  "heading": "Full Stack & Front-End Developer",
-  "description": "La web está todavía en desarrollo. Colaboramos con agencias de marketing y clientes en desarrollo web a medida e integraciones full stack.",
-  "actions": [
-    {
-      "label": "Contactar para proyectos",
-      "href": "mailto:nanoxtechnologies@gmail.com",
-      "variant": "primary",
-      "external": false
-    },
-    {
-      "label": "Ver GitHub",
-      "href": "https://github.com/Capitankanalla",
+      "label": "Ir a contacto",
+      "href": "mailto:el-teu-correu@domini.com",
       "variant": "secondary",
-      "external": true
+      "external": false
     }
-  ]
-}
+  ]    
+
