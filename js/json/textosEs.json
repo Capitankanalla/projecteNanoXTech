@@ -73,5 +73,58 @@
   "footer": {
     "tagline": "Desarrollo web y soluciones digitales a medida.",
     "copyrightText": "Nano X Tech. Todos los derechos reservados."
+  },
+  "servicesPage": {
+  "meta": {
+    "title": "Servicios | Desarrollo web, apps y optimización",
+    "description": "Webs, aplicaciones y optimización de rendimiento para empresas, autónomos y negocios. Cuéntame tu problema y te propongo la solución."
+  },
+  "hero": {
+    "eyebrow": "Servicios",
+    "title": "Tu negocio necesita resultados, no solo una web",
+    "description": "Elige el problema que quieres resolver y te explico cómo lo abordo.",
+    "cta": "Cuéntame tu caso"
+  },
+  "labels": { "problem": "Tu problema", "solution": "Mi solución" },
+  "items": [
+    {
+      "eyebrow": "Desarrollo web",
+      "title": "Una web que trabaja para ti",
+      "problem": "Tu web actual no transmite confianza, tarda en cargar o no te trae clientes.",
+      "solution": "Diseño y desarrollo una web rápida, clara y pensada para que el visitante dé el siguiente paso.",
+      "points": ["Diseño a medida y responsive", "Carga ultrarrápida", "Lista para aparecer en Google"],
+      "cta": "Quiero una web"
+    },
+    {
+      "eyebrow": "Aplicaciones",
+      "title": "Herramientas a la medida de tu negocio",
+      "problem": "Pierdes tiempo con tareas manuales o hojas de cálculo que ya no dan más de sí.",
+      "solution": "Creo la aplicación que automatiza ese proceso y se adapta a cómo trabajas.",
+      "points": ["Análisis de tu flujo de trabajo", "Desarrollo a medida", "Soporte tras la entrega"],
+      "cta": "Quiero automatizar"
+    },
+    {
+      "eyebrow": "Optimización",
+      "title": "Tu web actual, más rápida y mejor posicionada",
+      "problem": "Tu web es lenta, pierde visitas y no aparece donde debería.",
+      "solution": "Audito y optimizo rendimiento, accesibilidad y SEO técnico sin rehacerla desde cero.",
+      "points": ["Auditoría con informe claro", "Mejoras medibles", "Seguimiento de resultados"],
+      "cta": "Quiero optimizar"
+    }
+  ],
+  "process": {
+    "eyebrow": "Cómo trabajo",
+    "title": "Tres pasos, sin sorpresas",
+    "steps": [
+      { "number": "01", "title": "Hablamos", "description": "Me cuentas qué necesitas y qué problema quieres resolver." },
+      { "number": "02", "title": "Propuesta", "description": "Te envío un plan claro con plazos y presupuesto cerrado." },
+      { "number": "03", "title": "Entrega", "description": "Desarrollo, revisamos juntos y lo dejamos funcionando." }
+    ]
+  },
+  "cta": {
+    "title": "¿Hablamos de tu proyecto?",
+    "description": "Cuéntame tu caso y te respondo con una propuesta concreta.",
+    "button": "Contactar"
   }
+}
 }
