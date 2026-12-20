@@ -12,6 +12,7 @@
     "menuCloseAriaLabel": "Cerrar menú",
     "mainAriaLabel": "Navegación principal",
     "links": {
+      "home": "Inicio",
       "services": "Servicios",
       "projects": "Proyectos",
       "contact": "Contacto"

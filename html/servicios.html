@@ -17,7 +17,25 @@
 </head>
 
 <body>
-    <!-- header idéntic al de index.html -->
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="logo" data-attr="aria-label:brand.ariaLabel" data-html="brand.logoHtml"></a>
+            <button class="menu-toggle" type="button" data-attr="aria-label:nav.menuToggleAriaLabel"
+                aria-expanded="false" aria-controls="main-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" data-attr="aria-label:nav.mainAriaLabel">
+                <ul>
+                    <li><a href="../index.html" data-text="nav.links.home"></a></li>
+                    <li><a href="html/proyectos.html" data-text="nav.links.projects"></a></li>
+                    <li><a href="html/contacto.html" data-text="nav.links.contact"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
     <main>
         <section class="hero section" id="inicio">
