@@ -176,16 +176,16 @@ p {
 }
 
 .logo {
+    display: inline-flex;
+    align-items: center;
     flex-shrink: 0;
-    font-size: 1.3rem;
-    font-weight: 700;
-    letter-spacing: -0.04em;
 }
 
-.logo span {
-    color: var(--color-accent);
+.logo img {
+    display: block;
+    width: 150px;
+    height: auto;
 }
-
 .main-nav ul {
     display: flex;
     align-items: center;
