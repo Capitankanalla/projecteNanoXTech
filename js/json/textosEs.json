@@ -83,10 +83,10 @@
   "hero": {
     "eyebrow": "Servicios",
     "title": "Tu negocio necesita resultados, no solo una web",
-    "description": "Elige el problema que quieres resolver y te explico cómo lo abordo.",
-    "cta": "Cuéntame tu caso"
+    "description": "Cuentanos que te gustaría que hiciera tu nuevo proyecto y te ayudamos a resolverlo.",
+    "cta": "Cuéntanos tu caso"
   },
-  "labels": { "problem": "Tu problema", "solution": "Mi solución" },
+  "labels": { "problem": "Tu problema", "solution": "Nuestra solución" },
   "items": [
     {
       "eyebrow": "Desarrollo web",
@@ -99,8 +99,8 @@
     {
       "eyebrow": "Aplicaciones",
       "title": "Herramientas a la medida de tu negocio",
-      "problem": "Pierdes tiempo con tareas manuales o hojas de cálculo que ya no dan más de sí.",
-      "solution": "Creo la aplicación que automatiza ese proceso y se adapta a cómo trabajas.",
+      "problem": "Pierdes tiempo con tareas manuales u hojas de cálculo que ya no dan más de sí.",
+      "solution": "Automatizamos esos procesos tediosos y repetitivos para que se adapte a cómo trabajas.",
       "points": ["Análisis de tu flujo de trabajo", "Desarrollo a medida", "Soporte tras la entrega"],
       "cta": "Quiero automatizar"
     },
@@ -108,23 +108,23 @@
       "eyebrow": "Optimización",
       "title": "Tu web actual, más rápida y mejor posicionada",
       "problem": "Tu web es lenta, pierde visitas y no aparece donde debería.",
-      "solution": "Audito y optimizo rendimiento, accesibilidad y SEO técnico sin rehacerla desde cero.",
+      "solution": "Auditamos y optimizamos rendimiento, accesibilidad y SEO técnico sin rehacerla desde cero, si no es necesario.",
       "points": ["Auditoría con informe claro", "Mejoras medibles", "Seguimiento de resultados"],
       "cta": "Quiero optimizar"
     }
   ],
   "process": {
-    "eyebrow": "Cómo trabajo",
+    "eyebrow": "Cómo trabajamos",
     "title": "Tres pasos, sin sorpresas",
     "steps": [
-      { "number": "01", "title": "Hablamos", "description": "Me cuentas qué necesitas y qué problema quieres resolver." },
-      { "number": "02", "title": "Propuesta", "description": "Te envío un plan claro con plazos y presupuesto cerrado." },
+      { "number": "01", "title": "Hablamos", "description": "Cuentanos qué necesitas y qué problema quieres resolver." },
+      { "number": "02", "title": "Propuesta", "description": "Te enviamos un plan claro con plazos y presupuesto cerrado." },
       { "number": "03", "title": "Entrega", "description": "Desarrollo, revisamos juntos y lo dejamos funcionando." }
     ]
   },
   "cta": {
     "title": "¿Hablamos de tu proyecto?",
-    "description": "Cuéntame tu caso y te respondo con una propuesta concreta.",
+    "description": "Cuéntanos tu caso y te respondemos con una propuesta concreta.",
     "button": "Contactar"
   }
 }
