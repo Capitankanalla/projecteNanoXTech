@@ -5,7 +5,7 @@
   },
   "brand": {
     "ariaLabel": "Nano X Tech - Inicio",
-    "logoHtml": "<img src=\"./data/logoNanoX.webp\" alt=\"Nano X Tech\" >"
+    "logoHtml": "<img src=\"/data/logoNanoX.webp\" alt=\"Nano X Tech\" >"
   },
   "nav": {
     "menuToggleAriaLabel": "Abrir menú",
