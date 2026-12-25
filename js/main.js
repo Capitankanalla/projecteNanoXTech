@@ -1,5 +1,10 @@
 'use strict';
 
+//constant per saber l'arrel del projecte i carregar la ruta correcte
+
+const ROOT_URL = document.currentScript
+    ? new URL('../', document.currentScript.src).href
+    : './';
 const CONTENT_URL = document.currentScript
     ? new URL('./json/textosEs.json', document.currentScript.src).href
     : './js/json/textosEs.json';
@@ -32,7 +37,7 @@ async function applyPageContent(url = CONTENT_URL) {
         document.querySelectorAll('[data-html]').forEach((el) => {
             const value = getByPath(content, el.dataset.html);
             if (typeof value === 'string') {
-                el.innerHTML = value;
+                el.innerHTML = value.replaceAll('src="data/', `src="${ROOT_URL}data/`);
             }
         });
 
