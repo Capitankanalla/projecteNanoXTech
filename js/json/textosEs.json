@@ -76,56 +76,56 @@
     "copyrightText": "Nano X Tech. Todos los derechos reservados."
   },
   "servicesPage": {
-  "meta": {
-    "title": "Servicios | Desarrollo web, apps y optimización",
-    "description": "Webs, aplicaciones y optimización de rendimiento para empresas, autónomos y negocios. Cuéntame tu problema y te propongo la solución."
-  },
-  "hero": {
-    "eyebrow": "Servicios",
-    "title": "Tu negocio necesita resultados, no solo una web",
-    "description": "Cuentanos que te gustaría que hiciera tu nuevo proyecto y te ayudamos a resolverlo.",
-    "cta": "Cuéntanos tu caso"
-  },
-  "labels": { "problem": "Tu problema", "solution": "Nuestra solución" },
-  "items": [
-    {
-      "eyebrow": "Desarrollo web",
-      "title": "Una web que trabaja para ti",
-      "problem": "Tu web actual no transmite confianza, tarda en cargar o no te trae clientes.",
-      "solution": "Diseño y desarrollo una web rápida, clara y pensada para que el visitante dé el siguiente paso.",
-      "points": ["Diseño a medida y responsive", "Carga ultrarrápida", "Lista para aparecer en Google"],
-      "cta": "Quiero una web"
+    "meta": {
+      "title": "Servicios | Desarrollo web, apps y optimización",
+      "description": "Webs, aplicaciones y optimización del rendimiento para empresas y autónomos. Cuéntanos tu problema y te proponemos una solución."
     },
-    {
-      "eyebrow": "Aplicaciones",
-      "title": "Herramientas a la medida de tu negocio",
-      "problem": "Pierdes tiempo con tareas manuales u hojas de cálculo que ya no dan más de sí.",
-      "solution": "Automatizamos esos procesos tediosos y repetitivos para que se adapte a cómo trabajas.",
-      "points": ["Análisis de tu flujo de trabajo", "Desarrollo a medida", "Soporte tras la entrega"],
-      "cta": "Quiero automatizar"
+    "hero": {
+      "eyebrow": "Servicios",
+      "title": "Tu negocio necesita resultados, no solo una web",
+      "description": "Cuéntanos qué te gustaría conseguir con tu nuevo proyecto y te ayudamos a hacerlo realidad.",
+      "cta": "Cuéntanos tu caso"
     },
-    {
-      "eyebrow": "Optimización",
-      "title": "Tu web actual, más rápida y mejor posicionada",
-      "problem": "Tu web es lenta, pierde visitas y no aparece donde debería.",
-      "solution": "Auditamos y optimizamos rendimiento, accesibilidad y SEO técnico sin rehacerla desde cero, si no es necesario.",
-      "points": ["Auditoría con informe claro", "Mejoras medibles", "Seguimiento de resultados"],
-      "cta": "Quiero optimizar"
+    "labels": { "problem": "Tu problema", "solution": "Nuestra solución" },
+    "items": [
+      {
+        "eyebrow": "Desarrollo web",
+        "title": "Una web que trabaja para ti",
+        "problem": "Tu web actual no transmite confianza, tarda en cargar o no te trae clientes.",
+        "solution": "Diseñamos y desarrollamos una web rápida y clara, pensada para que tus visitantes den el siguiente paso.",
+        "points": ["Diseño a medida y responsive", "Carga ultrarrápida", "Preparada para que Google la encuentre"],
+        "cta": "Quiero una web"
+      },
+      {
+        "eyebrow": "Aplicaciones",
+        "title": "Herramientas a la medida de tu negocio",
+        "problem": "Pierdes tiempo con tareas manuales u hojas de cálculo que ya no dan más de sí.",
+        "solution": "Automatizamos las tareas repetitivas con herramientas que se adaptan a tu forma de trabajar.",
+        "points": ["Análisis de tu flujo de trabajo", "Desarrollo a medida", "Soporte tras la entrega"],
+        "cta": "Quiero automatizar"
+      },
+      {
+        "eyebrow": "Optimización",
+        "title": "Tu web actual, más rápida y mejor posicionada",
+        "problem": "Tu web es lenta, pierde visitas y no aparece donde debería.",
+        "solution": "Auditamos y optimizamos el rendimiento, la accesibilidad y el SEO técnico, sin rehacerla desde cero si no hace falta.",
+        "points": ["Auditoría con informe claro", "Mejoras medibles", "Seguimiento de resultados"],
+        "cta": "Quiero optimizar"
+      }
+    ],
+    "process": {
+      "eyebrow": "Cómo trabajamos",
+      "title": "Tres pasos, sin sorpresas",
+      "steps": [
+        { "number": "01", "title": "Hablamos", "description": "Cuéntanos qué necesitas y qué problema quieres resolver." },
+        { "number": "02", "title": "Propuesta", "description": "Te enviamos un plan claro con plazos y presupuesto cerrado." },
+        { "number": "03", "title": "Entrega", "description": "Desarrollamos, revisamos contigo y lo dejamos funcionando." }
+      ]
+    },
+    "cta": {
+      "title": "¿Hablamos de tu proyecto?",
+      "description": "Cuéntanos tu caso y te respondemos con una propuesta concreta.",
+      "button": "Contactar"
     }
-  ],
-  "process": {
-    "eyebrow": "Cómo trabajamos",
-    "title": "Tres pasos, sin sorpresas",
-    "steps": [
-      { "number": "01", "title": "Hablamos", "description": "Cuentanos qué necesitas y qué problema quieres resolver." },
-      { "number": "02", "title": "Propuesta", "description": "Te enviamos un plan claro con plazos y presupuesto cerrado." },
-      { "number": "03", "title": "Entrega", "description": "Desarrollo, revisamos juntos y lo dejamos funcionando." }
-    ]
-  },
-  "cta": {
-    "title": "¿Hablamos de tu proyecto?",
-    "description": "Cuéntanos tu caso y te respondemos con una propuesta concreta.",
-    "button": "Contactar"
   }
-}
 }
