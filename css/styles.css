@@ -75,6 +75,7 @@ ol {
 
 .section {
     padding-block: var(--section-spacing);
+    background-color: var(--color-sections);
 }
 
 .eyebrow {
