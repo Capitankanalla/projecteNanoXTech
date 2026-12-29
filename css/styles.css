@@ -359,6 +359,17 @@ p {
     transform: translateY(-3px);
 }
 
+/* Afegim espaiat i centrat dels CTA exclusivament a la pàgina de Serveis */
+.page-hero .button, 
+.cta-section .button,
+.service-solution .button {
+    display: flex;
+    width: fit-content;
+    margin-top: 2.25rem;      /* Dona aire respecte a la llista de punts */
+    margin-inline: auto;      /* Centra el botó horitzontalment */
+    padding: 0.85rem 1.75rem; /* Opcional: el fa lleugerament més generós */
+}
+
 .service-number {
     display: inline-block;
     margin-bottom: 1.25rem;
