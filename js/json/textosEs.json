@@ -20,7 +20,7 @@
   },
   "hero": {
     "eyebrow": "DESARROLLO WEB · COLABORACIÓN TÉCNICA · SOLUCIONES A MEDIDA",
-    "titleHtml": "Tu equipo técnico para llevar <span>los proyectos web más lejos.</span>",
+    "titleHtml": "Tu equipo técnico para llevar <span>tus proyectos web más lejos.</span>",
     "description": "Colaboramos con agencias y empresas para desarrollar, mejorar y mantener sitios web y aplicaciones, con soluciones adaptadas a las necesidades de cada proyecto.",
     "primaryCta": "Cuéntanos tu proyecto",
     "secondaryCta": "Descubre nuestros servicios",
@@ -39,14 +39,14 @@
     },
     {
       "number": "02",
-      "title": "Aplicaciones e integraciones",
-      "description": "Desarrollo a medida y conexión entre tus herramientas (APIs) para automatizar el trabajo diario.",
+      "title": "Optimización y mantenimiento",
+      "description": "Mejora de velocidad, SEO técnico y soporte continuo para que tu web actual funcione siempre al máximo.",
       "linkText": "Ver detalles"
     },
     {
       "number": "03",
-      "title": "Optimización y mantenimiento",
-      "description": "Mejora de velocidad, SEO técnico y soporte continuo para que tu web actual funcione siempre al máximo.",
+      "title": "Aplicaciones e integraciones",
+      "description": "Desarrollo a medida y conexión entre tus herramientas (APIs) para automatizar el trabajo diario.",      
       "linkText": "Ver detalles"
     }
   ]
@@ -75,6 +75,7 @@
     "tagline": "Desarrollo web y soluciones digitales a medida.",
     "copyrightText": "Nano X Tech. Todos los derechos reservados."
   },
+  
   "servicesPage": {
   "meta": {
     "title": "Servicios | Desarrollo web, integraciones y optimización",
@@ -105,6 +106,19 @@
       "cta": "Si, hazme un presupuesto"
     },
     {
+      "eyebrow": "Optimización y mantenimiento",
+      "title": "Tu web actual más rápida, segura y bien posicionada",
+      "problem": "Tienes una web que tarda en cargar, da fallos técnicos o pierde posiciones en Google, pero no necesitas rehacerla desde cero.",
+      "solution": "Auditamos el código y el rendimiento de tu sitio actual. Corregimos cuellos de botella, mejoramos la seguridad y nos encargamos del mantenimiento técnico para que tú te centres en tu negocio.",
+      "points": [
+        "Auditoría técnica y mejora de Core Web Vitals (velocidad)",
+        "Refactorización y limpieza de código para evitar fallos",
+        "Optimización de SEO técnico y accesibilidad web",
+        "Soporte técnico continuo, copias de seguridad y actualizaciones"
+            ],
+      "cta": "Solicitar auditoría"
+    },
+    {
       "eyebrow": "Aplicaciones e integraciones",
       "title": "Software a medida y conexión entre tus herramientas",
       "problem": "Pierdes horas cada semana pasando datos manualmente entre plataformas o gestionando el negocio con hojas de cálculo limitadas.",
@@ -116,19 +130,6 @@
         "Automatización de tareas repetitivas para ahorrar tiempo"
       ],
       "cta": "Consultar mi proyecto"
-    },
-    {
-      "eyebrow": "Optimización y mantenimiento",
-      "title": "Tu web actual más rápida, segura y bien posicionada",
-      "problem": "Tienes una web que tarda en cargar, da fallos técnicos o pierde posiciones en Google, pero no necesitas rehacerla desde cero.",
-      "solution": "Auditamos el código y el rendimiento de tu sitio actual. Corregimos cuellos de botella, mejoramos la seguridad y nos encargamos del mantenimiento técnico para que tú te centres en tu negocio.",
-      "points": [
-        "Auditoría técnica y mejora de Core Web Vitals (velocidad)",
-        "Refactorización y limpieza de código para evitar fallos",
-        "Optimización de SEO técnico y accesibilidad web",
-        "Soporte técnico continuo, copias de seguridad y actualizaciones"
-      ],
-      "cta": "Solicitar auditoría"
     }
   ],
   "process": {

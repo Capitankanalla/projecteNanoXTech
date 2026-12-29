@@ -70,6 +70,12 @@ async function applyPageContent(url = CONTENT_URL) {
 
 document.addEventListener('DOMContentLoaded', async () => {
     const content = await applyPageContent();
+    if (window.location.hash) {
+        const targetSection = document.querySelector(window.location.hash);
+        if (targetSection) {
+            targetSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
 
     const openMenuLabel =
         getByPath(content, 'nav.menuToggleAriaLabel') || 'Abrir menú';
