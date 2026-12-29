@@ -482,12 +482,113 @@ p {
     transform: translateX(4px);
 }
 
+/* =========================================
+   Services Detail Page (servicios.html)
+   ========================================= */
+
+.service-detail {
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-background);
+}
+
+/* Alterna el fons de les seccions parells perquè respiri */
+.service-detail:nth-of-type(odd) {
+    background-color: var(--color-sections);
+}
+
+/* Estructura de 2 columnes: El reto (esquerra) vs Cómo lo resolvemos (dreta) */
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.65fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* Caixa per a "El reto" */
+.service-problem {
+    padding: 1.75rem;
+    border: 1px solid var(--color-border);
+    border-left: 3px solid var(--color-muted);
+    border-radius: var(--radius);
+    background-color: rgba(15, 23, 42, 0.55);
+}
+
+.service-problem h3 {
+    margin-bottom: 0.75rem;
+    color: var(--color-light);
+    font-size: 1.05rem;
+}
+
+/* Caixa destacada per a "Cómo lo resolvemos" */
+.service-solution {
+    padding: 2rem;
+    border: 1px solid var(--color-border);
+    border-top: 3px solid var(--color-accent);
+    border-radius: var(--radius);
+    background-color: var(--color-surface-light);
+}
+
+.service-solution h3 {
+    margin-bottom: 0.75rem;
+    color: var(--color-light);
+    font-size: 1.15rem;
+}
+
+.service-solution > p {
+    color: #CBD5E1;
+}
+
+/* Llista de punts en graella de 2 columnes */
+.check-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 1.5rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.check-list li {
+    position: relative;
+    padding-left: 1.5rem;
+    font-size: 0.92rem;
+    color: var(--color-light);
+    line-height: 1.45;
+}
+
+.check-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--color-accent);
+    font-weight: 700;
+}
+
+/* Secció final de Contacte (CTA inferior) */
+.cta-section {
+    text-align: center;
+    background-color: var(--color-background);
+    border-top: 1px solid var(--color-border);
+}
+
+.cta-section .container {
+    max-width: 720px;
+}
+
+.cta-section h2 {
+    margin-bottom: 1rem;
+}
+
+.cta-section p {
+    font-size: 1.05rem;
+}
 /* Footer */
 
 .site-footer {
     padding-block: 2.25rem;
     border-top: 1px solid var(--color-border);
-    background-color: var(--color-background);
+    background-color: var(--color-surface-light);
 }
 
 .footer-content {
@@ -549,6 +650,11 @@ p {
 
     .services-grid,
     .projects-preview-grid {
+        grid-template-columns: 1fr;
+    }
+
+        .service-detail-grid,
+    .check-list {
         grid-template-columns: 1fr;
     }
 }
