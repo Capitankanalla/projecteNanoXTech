@@ -334,13 +334,17 @@ p {
     border-bottom: 1px solid var(--color-border);
 }
 
-.services-grid {
+.services-grid,
+.process-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.25rem;
 }
 
-.service-card {
+.service-card,
+.service-problem,
+.service-solution,
+.process-step {
     display: flex;
     flex-direction: column;
     padding: 1.75rem;
@@ -353,7 +357,10 @@ p {
         transform var(--transition);
 }
 
-.service-card:hover {
+.service-card:hover,
+.service-problem:hover,
+.service-solution:hover,
+.process-step:hover {
     border-color: var(--color-accent);
     background-color: rgba(30, 41, 59, 0.65);
     transform: translateY(-3px);
@@ -583,7 +590,32 @@ p {
 .cta-section p {
     font-size: 1.05rem;
 }
-/* Footer */
+
+/* Services Detail Page */
+.service-detail,
+.process-section {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.check-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.check-list li::before {
+    content: "✓ ";
+    color: var(--color-accent);
+    font-weight: 700;
+}
+/*=================== Footer ======================*/
 
 .site-footer {
     padding-block: 2.25rem;
@@ -649,7 +681,9 @@ p {
     }
 
     .services-grid,
-    .projects-preview-grid {
+    .projects-preview-grid,
+     .service-detail-grid,
+    .process-grid  {
         grid-template-columns: 1fr;
     }
 
