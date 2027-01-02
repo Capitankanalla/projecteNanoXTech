@@ -189,7 +189,12 @@
       },
       "messageLabel": "Detalles del proyecto",
       "messagePlaceholder": "Describe brevemente qué necesitas, objetivos o plazos aproximados...",
-      "submitButton": "Enviar consulta"
+      "submitButton": "Enviar consulta",
+      "phoneLabel": "Teléfono de contacto",
+      "phonePlaceholder": "+34 600 000 000",
+      "datetimeLabel": "Fecha y hora para agendar",
+      "callbackSubmitButton": "Solicitar llamada",
+      "backToFormButton": "Prefiero escribir un mensaje"
     }
   }
 }

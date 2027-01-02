@@ -671,6 +671,14 @@ p {
     margin-top: 0.5rem;
 }
 
+.contact-form[hidden] {
+     display: none;
+ }
+
+ .form-group input[type="datetime-local"] {
+     color-scheme: dark;
+ }
+
 /*=================== Footer ======================*/
 
 .site-footer {

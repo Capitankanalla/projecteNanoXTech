@@ -43,10 +43,12 @@
             <div class="container hero-content">
                 <p class="eyebrow" data-text="contactPage.hero.eyebrow">Contacto</p>
                 <h1 data-text="contactPage.hero.title">Cuéntanos tu idea</h1>
-                <p class="hero-description" data-text="contactPage.hero.description">Recogida de datos para dar forma a tu
+                <p class="hero-description" data-text="contactPage.hero.description">Recogida de datos para dar forma a
+                    tu
                     idea</p>
                 <div class="hero-actions">
-                    <a href="#formulario" class="button button-primary" data-text="contactPage.hero.cta">Prefiero que me llameis</a>
+                    <a href="#formulario" class="button button-primary" id="btn-callback-mode"
+                        data-text="contactPage.hero.cta">Prefiero que me llameis</a>
                 </div>
                 <p class="hero-note" data-text="hero.note"></p>
             </div>
@@ -93,6 +95,31 @@
 
                     <button type="submit" class="button button-primary"
                         data-text="contactPage.form.submitButton"></button>
+                </form>
+                <form class="contact-form" id="callback-form" hidden novalidate>
+                    <div class="form-group">
+                        <label for="callback-name" data-text="contactPage.form.nameLabel"></label>
+                        <input type="text" id="callback-name" name="callbackName" required
+                            data-attr="placeholder:contactPage.form.namePlaceholder">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="callback-phone" data-text="contactPage.form.phoneLabel"></label>
+                        <input type="tel" id="callback-phone" name="phone" required
+                            data-attr="placeholder:contactPage.form.phonePlaceholder">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="callback-datetime" data-text="contactPage.form.datetimeLabel"></label>
+                        <input type="datetime-local" id="callback-datetime" name="datetime" required>
+                    </div>
+
+                    <div class="hero-actions">
+                        <button type="submit" class="button button-primary"
+                            data-text="contactPage.form.callbackSubmitButton"></button>
+                        <button type="button" class="button button-secondary" id="btn-standard-mode"
+                            data-text="contactPage.form.backToFormButton"></button>
+                    </div>
                 </form>
             </div>
         </section>

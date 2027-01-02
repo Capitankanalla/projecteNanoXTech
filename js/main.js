@@ -165,4 +165,14 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         sections.forEach((section) => observer.observe(section));
     }
+    const toggleForm = (showCallback) => {
+        const standard = document.querySelector('#contact-form');
+        const callback = document.querySelector('#callback-form');
+        if (!standard || !callback) return;
+        standard.hidden = showCallback;
+        callback.hidden = !showCallback;
+    };
+
+    document.querySelector('#btn-callback-mode')?.addEventListener('click', () => toggleForm(true));
+    document.querySelector('#btn-standard-mode')?.addEventListener('click', () => toggleForm(false));
 });
