@@ -43,10 +43,72 @@
             <div class="container hero-content">
                 <p class="eyebrow" data-text="contactPage.hero.eyebrow">Contacto</p>
                 <h1 data-text="contactPage.hero.title">Cuéntanos tu proyecto</h1>
-                <p class="hero-description" data-text="contactPage.hero.description">Recogida de datos para diseñar tu proyecto</p>
+                <p class="hero-description" data-text="contactPage.hero.description">Recogida de datos para diseñar tu
+                    proyecto</p>
                 <div class="hero-actions">
-                    <a href="contacto.html" class="button button-primary" data-text="contactPage.hero.cta">Acceso al formulario</a>
+                    <a href="#formulario" class="button button-primary" data-text="contactPage.hero.cta">Acceso al
+                        formulario</a>
                 </div>
                 <p class="hero-note" data-text="hero.note"></p>
             </div>
         </section>
+        <section class="section" id="formulario">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow" data-text="contactPage.form.eyebrow"></p>
+                    <h2 data-text="contactPage.form.title"></h2>
+                    <p data-text="contactPage.form.subtitle"></p>
+                </div>
+
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name" data-text="contactPage.form.nameLabel"></label>
+                        <input type="text" id="name" name="name" required
+                            data-attr="placeholder:contactPage.form.namePlaceholder">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" data-text="contactPage.form.emailLabel"></label>
+                        <input type="email" id="email" name="email" required
+                            data-attr="placeholder:contactPage.form.emailPlaceholder">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service" data-text="contactPage.form.serviceLabel"></label>
+                        <select id="service" name="service" required>
+                            <option value="" data-text="contactPage.form.servicePlaceholder"></option>
+                            <option value="desarrollo" data-text="contactPage.form.serviceOptions.desarrollo"></option>
+                            <option value="optimizacion" data-text="contactPage.form.serviceOptions.optimizacion">
+                            </option>
+                            <option value="aplicaciones" data-text="contactPage.form.serviceOptions.aplicaciones">
+                            </option>
+                            <option value="otro" data-text="contactPage.form.serviceOptions.otro"></option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" data-text="contactPage.form.messageLabel"></label>
+                        <textarea id="message" name="message" rows="5" required
+                            data-attr="placeholder:contactPage.form.messagePlaceholder"></textarea>
+                    </div>
+
+                    <button type="submit" class="button button-primary"
+                        data-text="contactPage.form.submitButton"></button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="../index.html" class="logo" data-attr="aria-label:brand.ariaLabel" data-html="brand.logoHtml"></a>
+
+            <p data-text="footer.tagline"></p>
+
+            <p class="copyright">
+                &copy; <span id="currentYear"></span> <span data-text="footer.copyrightText"></span>
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

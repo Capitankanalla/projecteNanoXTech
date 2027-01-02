@@ -27,30 +27,30 @@
     "note": "Comunicación directa. Soluciones prácticas. Desarrollo a medida."
   },
   "services": {
-  "eyebrow": "SERVICIOS",
-  "title": "Soluciones web para cada etapa de tu negocio",
-  "subtitle": "Desde crear tu presencia digital desde cero hasta automatizar procesos o mejorar el rendimiento de tu web actual.",
-  "items": [
-    {
-      "number": "01",
-      "title": "Desarrollo web",
-      "description": "Sitios web corporativos rápidos, a medida y diseñados para convertir visitas en clientes.",
-      "linkText": "Ver detalles"
-    },
-    {
-      "number": "02",
-      "title": "Optimización y mantenimiento",
-      "description": "Mejora de velocidad, SEO técnico y soporte continuo para que tu web actual funcione siempre al máximo.",
-      "linkText": "Ver detalles"
-    },
-    {
-      "number": "03",
-      "title": "Aplicaciones e integraciones",
-      "description": "Desarrollo a medida y conexión entre tus herramientas (APIs) para automatizar el trabajo diario.",      
-      "linkText": "Ver detalles"
-    }
-  ]
-},
+    "eyebrow": "SERVICIOS",
+    "title": "Soluciones web para cada etapa de tu negocio",
+    "subtitle": "Desde crear tu presencia digital desde cero hasta automatizar procesos o mejorar el rendimiento de tu web actual.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Desarrollo web",
+        "description": "Sitios web corporativos rápidos, a medida y diseñados para convertir visitas en clientes.",
+        "linkText": "Ver detalles"
+      },
+      {
+        "number": "02",
+        "title": "Optimización y mantenimiento",
+        "description": "Mejora de velocidad, SEO técnico y soporte continuo para que tu web actual funcione siempre al máximo.",
+        "linkText": "Ver detalles"
+      },
+      {
+        "number": "03",
+        "title": "Aplicaciones e integraciones",
+        "description": "Desarrollo a medida y conexión entre tus herramientas (APIs) para automatizar el trabajo diario.",
+        "linkText": "Ver detalles"
+      }
+    ]
+  },
   "featuredProjects": {
     "eyebrow": "PROYECTOS",
     "title": "Proyectos recientes",
@@ -75,88 +75,119 @@
     "tagline": "Desarrollo web y soluciones digitales a medida.",
     "copyrightText": "Nano X Tech. Todos los derechos reservados."
   },
-  
   "servicesPage": {
-  "meta": {
-    "title": "Servicios | Desarrollo web, integraciones y optimización",
-    "description": "Desarrollo web a medida, aplicaciones, integraciones con APIs y optimización técnica para empresas y autónomos."
-  },
-  "hero": {
-    "eyebrow": "Servicios",
-    "title": "Soluciones web pensadas para hacer crecer tu negocio",
-    "description": "Desde crear tu sitio web desde cero hasta automatizar tus procesos internos o mejorar el rendimiento de tu plataforma actual.",
-    "cta": "Cuéntanos tu caso"
-  },
-  "labels": {
-    "problem": "El reto",
-    "solution": "Cómo lo resolvemos"
-  },
-  "items": [
-    {
-      "eyebrow": "Desarrollo web",
-      "title": "Una web rápida y profesional que trabaja para tu negocio",
-      "problem": "Tu web actual se ha quedado anticuada, no transmite confianza o directamente no te genera contactos.",
-      "solution": "Diseñamos y programamos sitios web desde cero, sin plantillas pesadas. Creamos una estructura clara y persuasiva para que tus visitas entiendan qué haces y den el paso de contactarte.",
-      "points": [
-        "Diseño 100% a medida y adaptado a cualquier dispositivo",
-        "Código limpio para una velocidad de carga ultrarrápida",
-        "Arquitectura optimizada para posicionamiento en Google (SEO)",
-        "Autogestionable para que puedas editar contenidos fácilmente"
-      ],
-      "cta": "Si, hazme un presupuesto"
+    "meta": {
+      "title": "Servicios | Desarrollo web, integraciones y optimización",
+      "description": "Desarrollo web a medida, aplicaciones, integraciones con APIs y optimización técnica para empresas y autónomos."
     },
-    {
-      "eyebrow": "Optimización y mantenimiento",
-      "title": "Tu web actual más rápida, segura y bien posicionada",
-      "problem": "Tienes una web que tarda en cargar, da fallos técnicos o pierde posiciones en Google, pero no necesitas rehacerla desde cero.",
-      "solution": "Auditamos el código y el rendimiento de tu sitio actual. Corregimos cuellos de botella, mejoramos la seguridad y nos encargamos del mantenimiento técnico para que tú te centres en tu negocio.",
-      "points": [
-        "Auditoría técnica y mejora de Core Web Vitals (velocidad)",
-        "Refactorización y limpieza de código para evitar fallos",
-        "Optimización de SEO técnico y accesibilidad web",
-        "Soporte técnico continuo, copias de seguridad y actualizaciones"
-            ],
-      "cta": "Solicitar auditoría"
+    "hero": {
+      "eyebrow": "Servicios",
+      "title": "Soluciones web pensadas para hacer crecer tu negocio",
+      "description": "Desde crear tu sitio web desde cero hasta automatizar tus procesos internos o mejorar el rendimiento de tu plataforma actual.",
+      "cta": "Cuéntanos tu caso"
     },
-    {
-      "eyebrow": "Aplicaciones e integraciones",
-      "title": "Software a medida y conexión entre tus herramientas",
-      "problem": "Pierdes horas cada semana pasando datos manualmente entre plataformas o gestionando el negocio con hojas de cálculo limitadas.",
-      "solution": "Desarrollamos aplicaciones web específicas para tu operativa y conectamos tus herramientas actuales mediante APIs para que los datos fluyan solos y sin errores.",
-      "points": [
-        "Desarrollo Full Stack adaptado a tus procesos internos",
-        "Integración de pasarelas de pago, CRMs, ERPs y APIs de terceros",
-        "Paneles de control y áreas privadas para clientes o empleados",
-        "Automatización de tareas repetitivas para ahorrar tiempo"
-      ],
-      "cta": "Consultar mi proyecto"
-    }
-  ],
-  "process": {
-    "eyebrow": "Cómo trabajamos",
-    "title": "Un proceso claro, de principio a fin",
-    "steps": [
+    "labels": {
+      "problem": "El reto",
+      "solution": "Cómo lo resolvemos"
+    },
+    "items": [
       {
-        "number": "01",
-        "title": "Diagnóstico",
-        "description": "Analizamos tu situación actual, tus objetivos y definimos qué solución técnica encaja mejor."
+        "eyebrow": "Desarrollo web",
+        "title": "Una web rápida y profesional que trabaja para tu negocio",
+        "problem": "Tu web actual se ha quedado anticuada, no transmite confianza o directamente no te genera contactos.",
+        "solution": "Diseñamos y programamos sitios web desde cero, sin plantillas pesadas. Creamos una estructura clara y persuasiva para que tus visitas entiendan qué haces y den el paso de contactarte.",
+        "points": [
+          "Diseño 100% a medida y adaptado a cualquier dispositivo",
+          "Código limpio para una velocidad de carga ultrarrápida",
+          "Arquitectura optimizada para posicionamiento en Google (SEO)",
+          "Autogestionable para que puedas editar contenidos fácilmente"
+        ],
+        "cta": "Si, hazme un presupuesto"
       },
       {
-        "number": "02",
-        "title": "Propuesta cerrada",
-        "description": "Te entregamos una hoja de ruta detallada con funcionalidades, plazos reales y presupuesto sin sorpresas."
+        "eyebrow": "Optimización y mantenimiento",
+        "title": "Tu web actual más rápida, segura y bien posicionada",
+        "problem": "Tienes una web que tarda en cargar, da fallos técnicos o pierde posiciones en Google, pero no necesitas rehacerla desde cero.",
+        "solution": "Auditamos el código y el rendimiento de tu sitio actual. Corregimos cuellos de botella, mejoramos la seguridad y nos encargamos del mantenimiento técnico para que tú te centres en tu negocio.",
+        "points": [
+          "Auditoría técnica y mejora de Core Web Vitals (velocidad)",
+          "Refactorización y limpieza de código para evitar fallos",
+          "Optimización de SEO técnico y accesibilidad web",
+          "Soporte técnico continuo, copias de seguridad y actualizaciones"
+        ],
+        "cta": "Solicitar auditoría"
       },
       {
-        "number": "03",
-        "title": "Desarrollo y lanzamiento",
-        "description": "Construimos la solución con revisiones periódicas, hacemos pruebas de rendimiento y la ponemos en marcha."
+        "eyebrow": "Aplicaciones e integraciones",
+        "title": "Software a medida y conexión entre tus herramientas",
+        "problem": "Pierdes horas cada semana pasando datos manualmente entre plataformas o gestionando el negocio con hojas de cálculo limitadas.",
+        "solution": "Desarrollamos aplicaciones web específicas para tu operativa y conectamos tus herramientas actuales mediante APIs para que los datos fluyan solos y sin errores.",
+        "points": [
+          "Desarrollo Full Stack adaptado a tus procesos internos",
+          "Integración de pasarelas de pago, CRMs, ERPs y APIs de terceros",
+          "Paneles de control y áreas privadas para clientes o empleados",
+          "Automatización de tareas repetitivas para ahorrar tiempo"
+        ],
+        "cta": "Consultar mi proyecto"
       }
-    ]
-  },
-  "cta": {
-    "title": "¿Tienes un proyecto o un reto técnico en mente?",
-    "description": "Explícanos qué necesitas y te responderemos con una propuesta clara y sin compromiso.",
-    "button": "Hablemos"
+    ],
+    "process": {
+      "eyebrow": "Cómo trabajamos",
+      "title": "Un proceso claro, de principio a fin",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Diagnóstico",
+          "description": "Analizamos tu situación actual, tus objetivos y definimos qué solución técnica encaja mejor."
+        },
+        {
+          "number": "02",
+          "title": "Propuesta cerrada",
+          "description": "Te entregamos una hoja de ruta detallada con funcionalidades, plazos reales y presupuesto sin sorpresas."
+        },
+        {
+          "number": "03",
+          "title": "Desarrollo y lanzamiento",
+          "description": "Construimos la solución con revisiones periódicas, hacemos pruebas de rendimiento y la ponemos en marcha."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Tienes un proyecto o un reto técnico en mente?",
+      "description": "Explícanos qué necesitas y te responderemos con una propuesta clara y sin compromiso.",
+      "button": "Hablemos"
+    }
+    },
+    "contactPage": {
+      "meta": {
+        "title": "Contacto | NanoX Tech - Desarrollo Web a Medida",
+        "description": "Cuéntanos tu proyecto web o aplicación. Comunicación directa y soluciones técnicas adaptadas a tus necesidades."
+      },
+      "hero": {
+        "eyebrow": "CONTACTO",
+        "title": "Cuéntanos tu proyecto",
+        "description": "Recogida de datos para diseñar tu proyecto.",
+        "cta": "Acceso al formulario"
+      },
+      "form": {
+        "eyebrow": "FORMULARIO DE CONTACTO",
+        "title": "¿Qué necesitas construir o mejorar?",
+        "subtitle": "Déjanos los detalles básicos de tu proyecto y te responderemos en menos de 24 horas laborables.",
+        "nameLabel": "Nombre o empresa",
+        "namePlaceholder": "Tu nombre o el de tu empresa",
+        "emailLabel": "Correo electrónico",
+        "emailPlaceholder": "nombre@empresa.com",
+        "serviceLabel": "Tipo de proyecto",
+        "servicePlaceholder": "Selecciona una opción",
+        "serviceOptions": {
+          "desarrollo": "Desarrollo web a medida",
+          "optimizacion": "Optimización, rendimiento o mantenimiento",
+          "aplicaciones": "Aplicación web / Full-stack",
+          "otro": "Otro / Colaboración técnica"
+        },
+        "messageLabel": "Detalles del proyecto",
+        "messagePlaceholder": "Describe brevemente qué necesitas, objetivos o plazos aproximados...",
+        "submitButton": "Enviar consulta"
+      }
+    }
   }
-}
-}
