@@ -194,7 +194,16 @@
       "phonePlaceholder": "+34 600 000 000",
       "datetimeLabel": "Fecha y hora para agendar",
       "callbackSubmitButton": "Solicitar llamada",
-      "backToFormButton": "Prefiero escribir un mensaje"
+      "backToFormButton": "Prefiero escribir un mensaje",
+      "messages": {
+        "required": "Por favor, completa este campo obligatorio.",
+        "invalidEmail": "Introduce un correo electrónico válido.",
+        "invalidPhone": "Introduce un teléfono de contacto válido.",
+        "pastDate": "Selecciona una fecha y hora futuras.",
+        "sending": "Enviando...",
+        "success": "Solicitud enviada correctamente. Te responderemos pronto.",
+        "genericError": "No se ha podido enviar el formulario. Inténtalo de nuevo."
+      }
     }
   }
 }
