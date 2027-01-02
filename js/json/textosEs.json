@@ -157,37 +157,39 @@
       "description": "Explícanos qué necesitas y te responderemos con una propuesta clara y sin compromiso.",
       "button": "Hablemos"
     }
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contacto | NanoX Tech - Desarrollo Web a Medida",
+      "description": "Cuéntanos tu proyecto web o aplicación. Comunicación directa y soluciones técnicas adaptadas a tus necesidades."
     },
-    "contactPage": {
-      "meta": {
-        "title": "Contacto | NanoX Tech - Desarrollo Web a Medida",
-        "description": "Cuéntanos tu proyecto web o aplicación. Comunicación directa y soluciones técnicas adaptadas a tus necesidades."
+    "hero": {
+      "eyebrow": "CONTACTO",
+      "title": "Cuéntanos tu idea",
+      "description": "Recogida de datos para diseñar tu proyecto.",
+      "cta": "Prefiero que me llameis"
+    },
+    "form": {
+      "eyebrow": "FORMULARIO DE CONTACTO",
+      "title": "¿Qué necesitas construir o mejorar?",
+      "subtitle": "Déjanos los detalles básicos de tu proyecto y te responderemos en 24 horas, excepto si es festivo o fin de semana.",
+      "callbackTitle": "Agenda una llamada",
+      "callbackSubtitle": "Déjanos tu teléfono y dinos cuándo te va bien que te llamemos.",
+      "nameLabel": "Nombre completo",
+      "namePlaceholder": "Tu nombre y apellidos",
+      "emailLabel": "Correo electrónico",
+      "emailPlaceholder": "nombre@empresa.com",
+      "serviceLabel": "Tipo de proyecto",
+      "servicePlaceholder": "Selecciona una opción",
+      "serviceOptions": {
+        "desarrollo": "Desarrollo web a medida",
+        "optimizacion": "Optimización, rendimiento o mantenimiento",
+        "aplicaciones": "Aplicación web / Full-stack",
+        "otro": "Otro / Colaboración técnica"
       },
-      "hero": {
-        "eyebrow": "CONTACTO",
-        "title": "Cuéntanos tu idea",
-        "description": "Recogida de datos para diseñar tu proyecto.",
-        "cta": "Prefiero que me llameis"
-      },
-      "form": {
-        "eyebrow": "FORMULARIO DE CONTACTO",
-        "title": "¿Qué necesitas construir o mejorar?",
-        "subtitle": "Déjanos los detalles básicos de tu proyecto y te responderemos en menos de 24 horas laborables.",
-        "nameLabel": "Nombre o empresa",
-        "namePlaceholder": "Tu nombre o el de tu empresa",
-        "emailLabel": "Correo electrónico",
-        "emailPlaceholder": "nombre@empresa.com",
-        "serviceLabel": "Tipo de proyecto",
-        "servicePlaceholder": "Selecciona una opción",
-        "serviceOptions": {
-          "desarrollo": "Desarrollo web a medida",
-          "optimizacion": "Optimización, rendimiento o mantenimiento",
-          "aplicaciones": "Aplicación web / Full-stack",
-          "otro": "Otro / Colaboración técnica"
-        },
-        "messageLabel": "Detalles del proyecto",
-        "messagePlaceholder": "Describe brevemente qué necesitas, objetivos o plazos aproximados...",
-        "submitButton": "Enviar consulta"
-      }
+      "messageLabel": "Detalles del proyecto",
+      "messagePlaceholder": "Describe brevemente qué necesitas, objetivos o plazos aproximados...",
+      "submitButton": "Enviar consulta"
     }
   }
+}
